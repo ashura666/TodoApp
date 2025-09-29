@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "ngvJhgeV5Cyr1BMf1slBphc73xkuLVW/oQOjkYINMfs=",
+  "Source": "ToDoApp",
+  "BasePath": "_content/ToDoApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ToDoApp/wwwroot",
+      "Source": "ToDoApp",
+      "ContentRoot": "/home/ken/ToDoApp/wwwroot/",
+      "BasePath": "_content/ToDoApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/ken/ToDoApp/wwwroot/index.html",
+      "SourceId": "ToDoApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/ken/ToDoApp/wwwroot/",
+      "BasePath": "_content/ToDoApp",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    }
+  ]
+}
