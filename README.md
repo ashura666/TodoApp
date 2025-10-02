@@ -88,7 +88,7 @@ Example JSON for `POST /api/todos`:
 
 ### UI
 
-![Todo UI](./home/ken/Pictures/Screenshot.png)
+![Todo UI](/Screenshot.png)
 (Add your screenshot here after running the app)
 
 ---
